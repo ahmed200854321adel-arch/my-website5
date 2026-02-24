@@ -1,0 +1,255 @@
+/* إعادة ضبط أساسية */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* خلفية الصفحة */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  line-height: 1.6;
+}
+
+/* الهيدر */
+header {
+  width: 100%;
+  height: 70px;
+  background-color: #fff;
+  box-shadow: 0 0 12px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+/* اللوجو */
+.logo img {
+  width: 60px;
+}
+
+/* روابط النافبار */
+.nav-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #007bff;
+}
+
+/* صورة الخلفية + النصوص الترحيبية */
+.hero {
+  position: relative;
+  margin-top: 70px; /* علشان الهيدر ثابت */
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.welcome-text {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  background: rgba(255,255,255,0.8);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.welcome-text h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.welcome-text h2 {
+  font-size: 20px;
+  color: #444;
+}
+
+/* القائمة الجانبية */
+.sidebar {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.sidebar button {
+  width: 100%;
+  height: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #407088;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar button:hover {
+  background-color: #ff4b5c;
+  color: #fff;
+}
+
+/* المحتوى الرئيسي */
+main {
+  width: 87%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+main h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+main img {
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+main p {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+/* الكورسات */
+.courses {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin: 40px auto;
+}
+
+.course {
+  width: 280px;
+  padding: 15px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.2);
+  background-color: #fff;
+}
+
+.course img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* الفوتر */
+footer {
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: red;
+}
+
+.footer-col {
+  text-align: center;
+}
+
+.footer-col h4 {
+  margin-bottom: 10px;
+  color: red;
+}
+
+/* استجابة للموبايل */
+@media (max-width: 768px) {
+  .welcome-text {
+    position: static;
+    transform: none;
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  main {
+    width: 95%;
+  }
+
+  .courses {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .course {
+    width: 90%;
+  }
+
+footer {
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: red;
+}
+
+.footer-col {
+  text-align: center;
+}
+
+.footer-col h4 {
+  margin-bottom: 10px;
+  color: red;
+}
+}
